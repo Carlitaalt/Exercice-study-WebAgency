@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Agency</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="icon" type="image/ico" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Header Section -->
+
+    <header>
+        <nav>
+            <img src="logo.png" alt="Web Agency Logo" class="logo">
+            <ul class="nav-links">
+                <li><a href="#acceuil">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="img-content">
+            <img src="slider/bg1.jpg" alt="Header Image">
+            <div class="arrow-left"><i class="fa-solid fa-chevron-left"></i></div>
+            <div class="arrow-right"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="text-overlay">
+                <h1><span>WEBAGENCY</span> : L'AGENCE DE TOUS<br> VOS PROJETS!</h1>
+                <p>Vous avez un projet web? La webagency vous aide à le réaliser.</p>
+                <button class="info-button">Plus d'infos</button>
+            </div>
+        </div>
+        
+    </header>
+
+    <!-- Main Section -->
+
+    <main>
+
+        <!-- Services -->
+
+        <div class="services">
+            <h1>NOS SERVICES</h1>
+            <div class="ligne-point"></div>
+            <p>De taille humaine, notre agence vous accompagne du début à la fin de votre projet. Nos experts vous aident à <br>
+            optimiser l'expérience utilisateur et tirer le meilleur potentiel de chaque support, du web au mobile.</p>
+            <div class="service-details">
+                <div class="image-ordi">
+                <img src="main-feature.png" alt="ordinateur">
+                </div>
+                <div class="service-all-text">
+                    <div class="groupe-text">
+                    <div class="line-logo">
+                    <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <div class="service-text">
+                    <h2>UX design</h2>
+                    <p>Une équipe passionnée qui place l'utilisateur final au centre de sa <br>
+                    démarche pour une technologie plus humaine.</p>
+                </div>
+                </div>
+                <div class="groupe-text">
+                    <div class="line-logo">
+                    <i class="fa-solid fa-box-open"></i>
+                    </div>
+                    <div class="service-text">
+                    <h2>UI design</h2>
+                    <p>Une interface optimisée qui permet à votre site web de rester à la plage <br>
+                    au gré des évolutions techniques et des nouveaux usages.</p>
+                </div>
+                </div>
+                <div class="groupe-text">
+                    <div class="line-logo">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    </div>
+                    <div class="service-text">
+                    <h2>SEO</h2>
+                    <p>Nos experts en référencement vous permettent d'améliorer le <br> positionnement de votre site afin d'augmenter votre conversion.</p>
+                    </div>
+                    </div>
+            </div>
+            </div>
+        </div>
+
+        <!-- Projets -->
+
+        <div class="projets">
+            <h1>NOS PROJETS</h1>
+            <div class="ligne-point"></div>
+            <p>Beaucoup d'entreprises et particuliers ont fais confiance pour leur projets ! Découvrez une sélection de nos <br>
+            réalisations tendances, modernes et innovantes.</p>
+            <div class="button-projets">
+                <p>Tous</p>
+                <p>Créations</p>
+                <p>Corporate</p>
+                <p>Portfolio</p>
+            </div>
+            <div class="images-projets">
+                <img src="portfolio/01.jpg" alt="projet1">
+                <img src="portfolio/02.jpg" alt="projet2">
+                <img src="portfolio/03.jpg" alt="projet3">
+                <img src="portfolio/04.jpg" alt="projet4">
+                <img src="portfolio/05.jpg" alt="projet5">
+                <img src="portfolio/06.jpg" alt="projet6">
+                <img src="portfolio/07.jpg" alt="projet7">
+                <img src="portfolio/08.jpg" alt="projet8">
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="map-container" style="position: relative;">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.999!2d2.292292!3d48.858373!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66fc8c2a0f273%3A0x8d75c2fae0a2c8!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1697155240000!5m2!1sfr!2sfr" 
+                width="100%" 
+                height="700" 
+                style="border:0; display:block;"
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <form>
+                <h2>Contact Info</h2>
+                <div class="info">
+                    <h3>WebAgency SAS</h3>
+                    <p>25 rue d'Hauteville 75010 PARIS</p>
+                    <p>Tel: +33102030405</p>
+                </div>
+                <input type="text" id="name" name="name" required style="width:100%;margin-bottom:10px;" placeholder="Nom">
+                <input type="email" id="email" name="email" required style="width:100%;margin-bottom:10px;" placeholder="Email">
+                <textarea id="message" name="message" rows="4" required style="width:100%;margin-bottom:10px;" placeholder="Votre message..."></textarea>
+                <button type="submit" style="width:100%;">Send Message</button>
+            </form>
+        </div>
+
+    </footer>
+    
+</body>
+</html>
